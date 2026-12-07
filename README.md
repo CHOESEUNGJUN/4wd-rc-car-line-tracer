@@ -1,5 +1,9 @@
 # 4WD RC카 라인트레이서 + 초음파 장애물 회피
 
+> **이 프로젝트는 [4wd_car_project](https://github.com/CHOESEUNGJUN/4wd_car_project) 로 이어집니다.**
+> PID 라인트레이서, 블루투스 수동/자동 전환 앱(굴노), 저주파 PWM 제어, Logic16 실측 보고서까지 최신 작업은 모두 그쪽에 있습니다.
+> This was our first version. The current project (PID line tracer, Bluetooth app, low-frequency PWM, logic-analyzer measurements) lives at **[4wd_car_project](https://github.com/CHOESEUNGJUN/4wd_car_project)**.
+
 에듀이노(Eduino) 4휠 스마트 RC카 키트(Arduino UNO)로 만든 라인트레이서.
 선을 따라 달리다가 장애물을 만나면 초음파 센서 하나와 서보로 장애물 폭을 재고, 옆으로 돌아서 다시 선으로 돌아온다.
 차체·모터·센서·배선은 키트 그대로 쓰고 코드는 새로 짰다.
